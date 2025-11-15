@@ -1,0 +1,419 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AndroidLayouts">
+    <shared>
+      <config />
+    </shared>
+    <layouts>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/drawable/ic_badge_default.xml">
+        <config>
+          <theme>@style/Theme.EcoCheckInApp</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/drawable/tooltip_background.xml">
+        <config>
+          <theme>@style/Theme.EcoCheckInApp</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/activity_login.xml">
+        <config>
+          <theme>@style/Theme.EcoCheckInApp</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/activity_main.xml">
+        <config>
+          <theme>@style/Theme.EcoCheckInApp</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/activity_place_detail.xml">
+        <config>
+          <theme>@style/Theme.EcoCheckInApp</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/activity_place_register.xml">
+        <config>
+          <theme>@style/Theme.EcoCheckInApp</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/activity_post_detail.xml">
+        <config>
+          <theme>@style/Theme.EcoCheckInApp</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/activity_register.xml">
+        <config>
+          <theme>@style/Theme.EcoCheckInApp</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/activity_write_post.xml">
+        <config>
+          <theme>@style/Theme.EcoCheckInApp</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/dialog_checkin.xml">
+        <config>
+          <theme>@style/Theme.EcoCheckInApp</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/fragment_feed.xml">
+        <config>
+          <theme>@style/Theme.EcoCheckInApp</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/fragment_home.xml">
+        <config>
+          <theme>@style/Theme.EcoCheckInApp</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/fragment_mypage.xml">
+        <config>
+          <theme>@style/Theme.EcoCheckInApp</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/fragment_settings.xml">
+        <config>
+          <theme>@style/Theme.EcoCheckInApp</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/item_feed_post.xml">
+        <config>
+          <theme>@style/Theme.EcoCheckInApp</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/item_grid_post.xml">
+        <config>
+          <theme>@style/Theme.EcoCheckInApp</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/item_post.xml">
+        <config>
+          <theme>@style/Theme.EcoCheckInApp</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/menu/bottom_nav_menu.xml">
+        <config>
+          <theme>@style/Theme.EcoCheckInApp</theme>
+        </config>
+      </layout>
+    </layouts>
+  </component>
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="NONE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="770d53da-61e5-4f9b-ad1e-630e8fdffe96" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../Week02/Welcome/app/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week02/Welcome/app/build.gradle" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week02/Welcome/app/proguard-rules.pro" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week02/Welcome/app/src/androidTest/java/com/inhatc/welcome/ExampleInstrumentedTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week02/Welcome/app/src/main/AndroidManifest.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week02/Welcome/app/src/main/java/com/inhatc/welcome/MainActivity.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week02/Welcome/app/src/main/res/drawable/ic_launcher_background.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week02/Welcome/app/src/main/res/drawable/ic_launcher_foreground.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week02/Welcome/app/src/main/res/layout/activity_main.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week02/Welcome/app/src/main/res/mipmap-anydpi/ic_launcher.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week02/Welcome/app/src/main/res/mipmap-anydpi/ic_launcher_round.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week02/Welcome/app/src/main/res/mipmap-hdpi/ic_launcher.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week02/Welcome/app/src/main/res/mipmap-hdpi/ic_launcher_round.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week02/Welcome/app/src/main/res/mipmap-mdpi/ic_launcher.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week02/Welcome/app/src/main/res/mipmap-mdpi/ic_launcher_round.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week02/Welcome/app/src/main/res/mipmap-xhdpi/ic_launcher.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week02/Welcome/app/src/main/res/mipmap-xhdpi/ic_launcher_round.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week02/Welcome/app/src/main/res/mipmap-xxhdpi/ic_launcher.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week02/Welcome/app/src/main/res/mipmap-xxhdpi/ic_launcher_round.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week02/Welcome/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week02/Welcome/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week02/Welcome/app/src/main/res/values-night/themes.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week02/Welcome/app/src/main/res/values/colors.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week02/Welcome/app/src/main/res/values/strings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week02/Welcome/app/src/main/res/values/themes.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week02/Welcome/app/src/main/res/xml/backup_rules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week02/Welcome/app/src/main/res/xml/data_extraction_rules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week02/Welcome/app/src/test/java/com/inhatc/welcome/ExampleUnitTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week02/Welcome/gradle/libs.versions.toml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week06/Android_Graphic/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week06/Android_Graphic/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week06/Android_Graphic/.idea/AndroidProjectSystem.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week06/Android_Graphic/.idea/appInsightsSettings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week06/Android_Graphic/.idea/compiler.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week06/Android_Graphic/.idea/deploymentTargetSelector.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week06/Android_Graphic/.idea/gradle.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week06/Android_Graphic/.idea/migrations.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week06/Android_Graphic/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week06/Android_Graphic/.idea/runConfigurations.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week06/Android_Graphic/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week06/Android_Graphic/app/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week06/Android_Graphic/app/build.gradle" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week06/Android_Graphic/app/proguard-rules.pro" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week06/Android_Graphic/app/src/androidTest/java/com/inhatc/android_graphic/ExampleInstrumentedTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week06/Android_Graphic/app/src/main/AndroidManifest.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week06/Android_Graphic/app/src/main/java/com/inhatc/android_graphic/MainActivity.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week06/Android_Graphic/app/src/main/java/com/inhatc/android_graphic/imgAndroiView.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week06/Android_Graphic/app/src/main/res/drawable/ic_launcher_background.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week06/Android_Graphic/app/src/main/res/drawable/ic_launcher_foreground.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week06/Android_Graphic/app/src/main/res/drawable/img_androi.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week06/Android_Graphic/app/src/main/res/layout/activity_main.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week06/Android_Graphic/app/src/main/res/mipmap-anydpi/ic_launcher.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week06/Android_Graphic/app/src/main/res/mipmap-anydpi/ic_launcher_round.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week06/Android_Graphic/app/src/main/res/mipmap-hdpi/ic_launcher.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week06/Android_Graphic/app/src/main/res/mipmap-hdpi/ic_launcher_round.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week06/Android_Graphic/app/src/main/res/mipmap-mdpi/ic_launcher.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week06/Android_Graphic/app/src/main/res/mipmap-mdpi/ic_launcher_round.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week06/Android_Graphic/app/src/main/res/mipmap-xhdpi/ic_launcher.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week06/Android_Graphic/app/src/main/res/mipmap-xhdpi/ic_launcher_round.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week06/Android_Graphic/app/src/main/res/mipmap-xxhdpi/ic_launcher.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week06/Android_Graphic/app/src/main/res/mipmap-xxhdpi/ic_launcher_round.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week06/Android_Graphic/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week06/Android_Graphic/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week06/Android_Graphic/app/src/main/res/values-night/themes.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week06/Android_Graphic/app/src/main/res/values/colors.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week06/Android_Graphic/app/src/main/res/values/strings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week06/Android_Graphic/app/src/main/res/values/themes.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week06/Android_Graphic/app/src/main/res/xml/backup_rules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week06/Android_Graphic/app/src/main/res/xml/data_extraction_rules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week06/Android_Graphic/app/src/test/java/com/inhatc/android_graphic/ExampleUnitTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week06/Android_Graphic/build.gradle" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week06/Android_Graphic/gradle.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week06/Android_Graphic/gradle/libs.versions.toml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week06/Android_Graphic/gradle/wrapper/gradle-wrapper.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week06/Android_Graphic/gradle/wrapper/gradle-wrapper.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week06/Android_Graphic/gradlew" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week06/Android_Graphic/gradlew.bat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week06/Android_Graphic/settings.gradle" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week07/Android_Gallery/app/src/main/res/drawable/img_1.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week07/Android_Gallery/app/src/main/res/drawable/img_2.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week07/Android_Gallery/app/src/main/res/drawable/img_3.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week07/Android_Gallery/app/src/main/res/drawable/img_4.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week07/Android_Gallery/app/src/main/res/drawable/img_5.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week07/Android_Gallery/app/src/main/res/drawable/img_6.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week07/Android_Gallery/app/src/main/res/drawable/img_7.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week07/Android_Gallery/app/src/main/res/drawable/img_8.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week07/Android_Gallery/app/src/main/res/drawable/img_9.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week07/Android_GridView/app/src/main/res/drawable/img_1.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week07/Android_GridView/app/src/main/res/drawable/img_2.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week07/Android_GridView/app/src/main/res/drawable/img_3.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week07/Android_GridView/app/src/main/res/drawable/img_4.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week07/Android_GridView/app/src/main/res/drawable/img_5.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week07/Android_GridView/app/src/main/res/drawable/img_6.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week07/Android_GridView/app/src/main/res/drawable/img_7.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week07/Android_GridView/app/src/main/res/drawable/img_8.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week07/Android_GridView/app/src/main/res/drawable/img_9.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week09/Android_Menu/app/src/main/res/drawable/album.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week09/Android_Menu/app/src/main/res/drawable/artist.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week09/Android_Menu/app/src/main/res/drawable/song.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week10/Android_AlertDialog/app/src/main/res/drawable/question.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week10/Android_Popup/app/src/main/res/drawable/light.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week13/Android_Firebase1/app/google-services.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Week13/Android_Firebase2/app/src/main/java/com/inhatc/android_firebase8/CustomerInfo.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../20230828" beforeDir="false" afterPath="$PROJECT_DIR$/../../../20230828" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../20240304/C#_Programing/Week13/20240603/Sol_B/.vs/Sol_B_202144046/xs/UserPrefs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../../20240304/C#_Programing/Week13/20240603/Sol_B/.vs/Sol_B_202144046/xs/UserPrefs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../20240304/C#_Programing/Week14_HW/SolWeek14B/.vs/SolWeek14B/FileContentIndex/251a184a-4c23-46bb-91e8-368fa88d5483.vsidx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../20240304/C#_Programing/Week14_HW/SolWeek14B/.vs/SolWeek14B/v17/.suo" beforeDir="false" afterPath="$PROJECT_DIR$/../../../20240304/C#_Programing/Week14_HW/SolWeek14B/.vs/SolWeek14B/v17/.suo" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../20240304/C#_Programing/Week14_HW/SolWeek14B/.vs/SolWeek14B/v17/DocumentLayout.json" beforeDir="false" afterPath="$PROJECT_DIR$/../../../20240304/C#_Programing/Week14_HW/SolWeek14B/.vs/SolWeek14B/v17/DocumentLayout.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../20240304/C#_Programing/Week14_HW/SolWeek14B/ProjFinancial/bin/Debug/ProjFinancial.exe" beforeDir="false" afterPath="$PROJECT_DIR$/../../../20240304/C#_Programing/Week14_HW/SolWeek14B/ProjFinancial/bin/Debug/ProjFinancial.exe" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../20240304/C#_Programing/Week14_HW/SolWeek14B/ProjFinancial/bin/Debug/ProjFinancial.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/../../../20240304/C#_Programing/Week14_HW/SolWeek14B/ProjFinancial/bin/Debug/ProjFinancial.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../20240304/C#_Programing/Week14_HW/SolWeek14B/ProjFinancial/obj/Debug/ProjFinancial.csproj.CoreCompileInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/../../../20240304/C#_Programing/Week14_HW/SolWeek14B/ProjFinancial/obj/Debug/ProjFinancial.csproj.CoreCompileInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../20240304/C#_Programing/Week14_HW/SolWeek14B/ProjFinancial/obj/Debug/ProjFinancial.csproj.FileListAbsolute.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../../../20240304/C#_Programing/Week14_HW/SolWeek14B/ProjFinancial/obj/Debug/ProjFinancial.csproj.FileListAbsolute.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../20240304/C#_Programing/Week14_HW/SolWeek14B/ProjFinancial/obj/Debug/ProjFinancial.exe" beforeDir="false" afterPath="$PROJECT_DIR$/../../../20240304/C#_Programing/Week14_HW/SolWeek14B/ProjFinancial/obj/Debug/ProjFinancial.exe" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../20240304/C#_Programing/Week14_HW/SolWeek14B/ProjFinancial/obj/Debug/ProjFinancial.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/../../../20240304/C#_Programing/Week14_HW/SolWeek14B/ProjFinancial/obj/Debug/ProjFinancial.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../20240304/Database/11주차, 12주차 과제/인사관리-2024.accdb" beforeDir="false" afterPath="$PROJECT_DIR$/../../../20240304/Database/11주차, 12주차 과제/인사관리-2024.accdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week10/bin/Week10/Game.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week10/bin/Week10/Game.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week10/bin/Week10/GameEx.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week10/bin/Week10/GameEx.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week11/bin/Week11/Animal.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week11/bin/Week11/Animal.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week11/bin/Week11/AnimalEx.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week11/bin/Week11/AnimalEx.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week11/bin/Week11/Bus.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week11/bin/Week11/Bus.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week11/bin/Week11/Car.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week11/bin/Week11/Car.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week11/bin/Week11/CarEx.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week11/bin/Week11/CarEx.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week11/bin/Week11/Cat.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week11/bin/Week11/Cat.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week11/bin/Week11/Child.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week11/bin/Week11/Child.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week11/bin/Week11/ChildEX.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week11/bin/Week11/ChildEX.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week11/bin/Week11/Dog.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week11/bin/Week11/Dog.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week11/bin/Week11/Driver.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week11/bin/Week11/Driver.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week11/bin/Week11/DriverEx.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week11/bin/Week11/DriverEx.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week11/bin/Week11/Game.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week11/bin/Week11/Game.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week11/bin/Week11/GameEx.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week11/bin/Week11/GameEx.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week11/bin/Week11/Hankook.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week11/bin/Week11/Hankook.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week11/bin/Week11/Kumho.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week11/bin/Week11/Kumho.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week11/bin/Week11/LOL.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week11/bin/Week11/LOL.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week11/bin/Week11/Pairi.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week11/bin/Week11/Pairi.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week11/bin/Week11/Parent.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week11/bin/Week11/Parent.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week11/bin/Week11/Pikachu.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week11/bin/Week11/Pikachu.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week11/bin/Week11/Pokemon.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week11/bin/Week11/Pokemon.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week11/bin/Week11/PokemonEx.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week11/bin/Week11/PokemonEx.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week11/bin/Week11/Purin.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week11/bin/Week11/Purin.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week11/bin/Week11/Supermario.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week11/bin/Week11/Supermario.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week11/bin/Week11/Taxi.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week11/bin/Week11/Taxi.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week11/bin/Week11/Tetris.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week11/bin/Week11/Tetris.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week11/bin/Week11/Tire.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week11/bin/Week11/Tire.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week11/bin/Week11/Vehicle.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week11/bin/Week11/Vehicle.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week12/bin/Week12/AirPods.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week12/bin/Week12/AirPods.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week12/bin/Week12/Audio.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week12/bin/Week12/Audio.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week12/bin/Week12/Buds.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week12/bin/Week12/Buds.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week12/bin/Week12/RemoteControl.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week12/bin/Week12/RemoteControl.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week12/bin/Week12/RemoteControlEx$1.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week12/bin/Week12/RemoteControlEx.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week12/bin/Week12/RemoteControlEx.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week12/bin/Week12/Searchable.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week12/bin/Week12/Searchable.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week12/bin/Week12/SmartPhone.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week12/bin/Week12/SmartPhone.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week12/bin/Week12/SmartPhoneEx.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week12/bin/Week12/SmartPhoneEx.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week12/bin/Week12/SmartTV.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week12/bin/Week12/SmartTV.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week12/bin/Week12/TV.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week12/bin/Week12/TV.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week12/bin/Week12/TonFree.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../../20240304/java/javaSrc/Week12/bin/Week12/TonFree.class" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ClangdSettings">
+    <option name="formatViaClangd" value="false" />
+  </component>
+  <component name="ExecutionTargetManager" SELECTED_TARGET="device_and_snapshot_combo_box_target[DeviceId(pluginId=LocalEmulator, isTemplate=false, identifier=path=/Users/minjae/.android/avd/Pixel_9_Pro.avd)]" />
+  <component name="ExternalProjectsData">
+    <projectState path="$PROJECT_DIR$">
+      <ProjectState />
+    </projectState>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="resourceFile" />
+        <option value="Class" />
+        <option value="layoutResourceFile" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../../.." />
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5
+}</component>
+  <component name="ProjectId" id="2x1IbykdnvV7tTiCTwFRN2dWHkJ" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Android App.app.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
+    &quot;cf.first.check.clang-format&quot;: &quot;false&quot;,
+    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\cccoh\AndroidStudioProjects\EcoCheckInApp\app\src\main\res\drawable" />
+      <recent name="C:\Users\cccoh\AndroidStudioProjects\EcoCheckInApp\app\src\main\res\layout" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="app" type="AndroidRunConfigurationType" factoryName="Android App">
+      <module name="EcoCheckInApp.app" />
+      <option name="ANDROID_RUN_CONFIGURATION_SCHEMA_VERSION" value="1" />
+      <option name="DEPLOY" value="true" />
+      <option name="DEPLOY_APK_FROM_BUNDLE" value="false" />
+      <option name="DEPLOY_AS_INSTANT" value="false" />
+      <option name="ARTIFACT_NAME" value="" />
+      <option name="PM_INSTALL_OPTIONS" value="" />
+      <option name="ALL_USERS" value="false" />
+      <option name="ALWAYS_INSTALL_WITH_PM" value="false" />
+      <option name="ALLOW_ASSUME_VERIFIED" value="false" />
+      <option name="CLEAR_APP_STORAGE" value="false" />
+      <option name="DYNAMIC_FEATURES_DISABLED_LIST" value="" />
+      <option name="ACTIVITY_EXTRA_FLAGS" value="" />
+      <option name="MODE" value="default_activity" />
+      <option name="RESTORE_ENABLED" value="false" />
+      <option name="RESTORE_FILE" value="" />
+      <option name="RESTORE_FRESH_INSTALL_ONLY" value="false" />
+      <option name="CLEAR_LOGCAT" value="false" />
+      <option name="SHOW_LOGCAT_AUTOMATICALLY" value="false" />
+      <option name="TARGET_SELECTION_MODE" value="DEVICE_AND_SNAPSHOT_COMBO_BOX" />
+      <option name="SELECTED_CLOUD_MATRIX_CONFIGURATION_ID" value="-1" />
+      <option name="SELECTED_CLOUD_MATRIX_PROJECT_ID" value="" />
+      <option name="DEBUGGER_TYPE" value="Auto" />
+      <Auto>
+        <option name="USE_JAVA_AWARE_DEBUGGER" value="false" />
+        <option name="SHOW_STATIC_VARS" value="true" />
+        <option name="WORKING_DIR" value="" />
+        <option name="TARGET_LOGGING_CHANNELS" value="lldb process:gdb-remote packets" />
+        <option name="SHOW_OPTIMIZED_WARNING" value="true" />
+        <option name="ATTACH_ON_WAIT_FOR_DEBUGGER" value="false" />
+        <option name="DEBUG_SANDBOX_SDK" value="false" />
+      </Auto>
+      <Hybrid>
+        <option name="USE_JAVA_AWARE_DEBUGGER" value="false" />
+        <option name="SHOW_STATIC_VARS" value="true" />
+        <option name="WORKING_DIR" value="" />
+        <option name="TARGET_LOGGING_CHANNELS" value="lldb process:gdb-remote packets" />
+        <option name="SHOW_OPTIMIZED_WARNING" value="true" />
+        <option name="ATTACH_ON_WAIT_FOR_DEBUGGER" value="false" />
+        <option name="DEBUG_SANDBOX_SDK" value="false" />
+      </Hybrid>
+      <Java>
+        <option name="ATTACH_ON_WAIT_FOR_DEBUGGER" value="false" />
+        <option name="DEBUG_SANDBOX_SDK" value="false" />
+      </Java>
+      <Native>
+        <option name="USE_JAVA_AWARE_DEBUGGER" value="false" />
+        <option name="SHOW_STATIC_VARS" value="true" />
+        <option name="WORKING_DIR" value="" />
+        <option name="TARGET_LOGGING_CHANNELS" value="lldb process:gdb-remote packets" />
+        <option name="SHOW_OPTIMIZED_WARNING" value="true" />
+        <option name="ATTACH_ON_WAIT_FOR_DEBUGGER" value="false" />
+        <option name="DEBUG_SANDBOX_SDK" value="false" />
+      </Native>
+      <Profilers>
+        <option name="ADVANCED_PROFILING_ENABLED" value="false" />
+        <option name="STARTUP_PROFILING_ENABLED" value="false" />
+        <option name="STARTUP_CPU_PROFILING_ENABLED" value="false" />
+        <option name="STARTUP_CPU_PROFILING_CONFIGURATION_NAME" value="Java/Kotlin Method Sample (legacy)" />
+        <option name="STARTUP_NATIVE_MEMORY_PROFILING_ENABLED" value="false" />
+        <option name="NATIVE_MEMORY_SAMPLE_RATE_BYTES" value="2048" />
+      </Profilers>
+      <option name="DEEP_LINK" value="" />
+      <option name="ACTIVITY" value="" />
+      <option name="ACTIVITY_CLASS" value="" />
+      <option name="SEARCH_ACTIVITY_IN_GLOBAL_SCOPE" value="false" />
+      <option name="SKIP_ACTIVITY_VALIDATION" value="false" />
+      <method v="2">
+        <option name="Android.Gradle.BeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="770d53da-61e5-4f9b-ad1e-630e8fdffe96" name="Changes" comment="" />
+      <created>1747099228266</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1747099228266</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="play_dynamic_filters_status">
+    <option name="appIdToCheckInfo">
+      <map>
+        <entry key="com.inhatc.ecocheckinapp">
+          <value>
+            <CheckInfo lastCheckTimestamp="1748307787003" />
+          </value>
+        </entry>
+        <entry key="com.inhatc.ecocheckinapp.test">
+          <value>
+            <CheckInfo lastCheckTimestamp="1748307787004" />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>

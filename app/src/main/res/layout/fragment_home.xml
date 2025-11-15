@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/text_home_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="오늘도 지구를 지킨 당신에게"
+            android:textStyle="bold"
+            android:textSize="22sp"
+            android:textColor="#111111"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/text_home_sub"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="친환경 실천을 체크인하고,\n같이 공유해보세요!"
+            android:textSize="15sp"
+            android:textColor="#666666"
+            android:layout_marginBottom="24dp" />
+
+
+        <!--        <ImageView-->
+<!--            android:id="@+id/img_home_example"-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="200dp"-->
+<!--            android:scaleType="centerCrop"-->
+<!--            android:src="@drawable/transparent_placeholder"-->
+<!--            android:background="@drawable/image_placeholder"-->
+<!--            android:layout_marginBottom="32dp"-->
+<!--            android:contentDescription="예시 이미지" />-->
+
+        <!-- 테스트용 버튼 섹션 -->
+
+        <fragment
+            android:id="@+id/home_map"
+            android:name="com.google.android.gms.maps.SupportMapFragment"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:layout_marginBottom="20dp"
+            />
+
+        <Button
+            android:id="@+id/btn_checkin_test"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="체크인 테스트 열기"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#4CAF50"
+            android:background="@drawable/rounded_button"
+            android:layout_marginBottom="16dp"
+            android:padding="12dp" />
+
+        <Button
+            android:id="@+id/btn_register_place_test"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="핫플 등록 열기"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#4CAF50"
+            android:background="@drawable/rounded_button"
+            android:layout_marginBottom="16dp"
+            android:padding="12dp" />
+
+        <Button
+            android:id="@+id/btn_place_detail_test"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="장소 상세 보기 열기"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#4CAF50"
+            android:background="@drawable/rounded_button"
+            android:padding="12dp" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "252196398807",
+    "firebase_url": "https://echocheckin-f2b75-default-rtdb.firebaseio.com",
+    "project_id": "echocheckin-f2b75",
+    "storage_bucket": "echocheckin-f2b75.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:252196398807:android:04f35dc6f6cedcded03292",
+        "android_client_info": {
+          "package_name": "com.inhatc.ecocheckinapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCLIweG-lmGr-Ilib3Bax6QUZqSyoPaK-A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

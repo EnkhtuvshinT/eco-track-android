@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:id="@+id/feed_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <!-- 여기에 버튼 추가 -->
+        <Button
+            android:id="@+id/btn_write_post"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="글쓰기"
+            android:layout_marginTop="16dp" />
+
+    </LinearLayout>
+</ScrollView>
